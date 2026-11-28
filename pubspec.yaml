@@ -1,0 +1,33 @@
+name: just_lod_kit
+description: "Levels of detail for just_game_engine's 3D models, built on meshoptimizer when models are cooked (skinned models keep their skeleton at every level), with the editor's scene-wide LOD view (a level forced, levels coloured) and a stats overlay."
+version: 0.1.0
+publish_to: none
+homepage: https://engine.justunknown.com/
+
+environment:
+  sdk: ^3.12.2
+  flutter: ">=3.47.1"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  just_game_engine: ^2.0.0
+  just_editor_core: ^0.2.0
+  just_meshopt: ^0.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  just_graphics_engine: any
+  just_streaming_kit: any
+
+# Its tests need the native library; an app (its editor build) says the same
+# in its pubspec.
+hooks:
+  user_defines:
+    just_meshopt:
+      build: true
+
+flutter:
+  uses-material-design: true
