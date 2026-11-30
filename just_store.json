@@ -1,0 +1,54 @@
+{
+  "author": {
+    "name": "Just Unknown",
+    "url": "https://justunknown.com"
+  },
+  "category": "kits",
+  "description": "Levels of detail for just_game_engine's 3D models, built on meshoptimizer when models are cooked (skinned models keep their skeleton at every level), with the editor's scene-wide LOD view (a level forced, levels coloured) and a stats overlay. In 3-D: on Windows, macOS, Linux, Android and iOS (3-D does not run on the web).",
+  "editor": {
+    "editorOnlyLibraries": [
+      "editor.dart",
+      "src/editor/"
+    ],
+    "modules": [
+      {
+        "class": "LodModule",
+        "library": "package:just_lod_kit/editor.dart",
+        "order": 19
+      }
+    ]
+  },
+  "id": "just_lod_kit",
+  "kind": "kit",
+  "license": {
+    "file": "LICENSE",
+    "spdx": "BSD-3-Clause"
+  },
+  "name": "LOD Kit",
+  "permissions": [
+    "native"
+  ],
+  "previews": [],
+  "requires": {
+    "just_game_engine": "^2.1.0",
+    "just_game_engine_editor": "^0.2.0"
+  },
+  "runtime": {
+    "setup": {
+      "file": "lib/game/game_boot.dart",
+      "snippet": "// A phone drops detail sooner, pops rather than fades, smaller impostors.\nLodKit.tune(engine);\n// The renderer's numbers over the game, shown with LodStatsLayer.visible.\nLodStatsLayer.install(engine);"
+    }
+  },
+  "schema": 1,
+  "stage": "beta",
+  "summary": "Levels of detail and HLOD for 3-D models, built on meshoptimizer when they're cooked.",
+  "tags": [
+    "3d",
+    "lod",
+    "hlod",
+    "performance",
+    "optimization",
+    "meshoptimizer"
+  ],
+  "version": "0.1.0-beta.1"
+}
