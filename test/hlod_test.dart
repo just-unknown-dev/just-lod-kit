@@ -244,7 +244,7 @@ void main() {
     final light = await HlodBaker(minMembers: 1).bake([textured, plain, paletted], pixels: (part, ref) async => picture);
     expect(light.clusters.map((c) => c.level), [2], reason: 'a few quads: no cell proxy, only one for the region');
     final proxy = bake.model.meshes[bake.clusters.firstWhere((c) => c.level == 1).node].primitives.single;
-    final atlas = bake.model.images[0].levels!.first;
+    final atlas = bake.model.images[0].levels!.first.unpacked();
     // each vertex's colour on the atlas: red or blue where the texture is,
     // green at the swatch
     List<int> at(double u, double v) {

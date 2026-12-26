@@ -4,6 +4,7 @@
 
 ### Added
 
+- HLOD baking reads models whose textures are packed (`just game cook`).
 - `MeshoptLodBuilder`: a model's levels of detail on meshoptimizer when it is cooked: each primitive simplified level by level over its own vertices (skinned models keep their skeleton), normals, texture coordinates and skin weights weighed, seams between parts locked, small parts dropped from far levels.
 - `LodKit.install` (the builder for cooking tools) and `LodKit.tune` (an engine's renderer for its platform).
 - `LodStatsLayer`: the renderer's numbers over the game.

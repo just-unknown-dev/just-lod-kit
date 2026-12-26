@@ -25,7 +25,7 @@ final class HlodTextures {
       if (data == null || image == null || image >= data.images.length) return null;
       final source = data.images[image];
       final levels = source.levels;
-      if (levels != null && levels.isNotEmpty) return levels.first;
+      if (levels != null && levels.isNotEmpty) return levels.first.unpacked();
       if (source.bytes.isEmpty) return null;
       try {
         return await decodeImage(source.bytes);
