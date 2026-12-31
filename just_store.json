@@ -30,7 +30,7 @@
   ],
   "previews": [],
   "requires": {
-    "just_game_engine": "^2.1.0",
+    "just_game_engine": "^2.3.0",
     "just_game_engine_editor": "^0.2.0"
   },
   "runtime": {
@@ -50,5 +50,5 @@
     "optimization",
     "meshoptimizer"
   ],
-  "version": "0.1.0-beta.1"
+  "version": "0.1.1-beta.1"
 }
