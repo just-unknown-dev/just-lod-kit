@@ -4,7 +4,7 @@
     "url": "https://justunknown.com"
   },
   "category": "kits",
-  "description": "Levels of detail for just_game_engine's 3D models, built on meshoptimizer when models are cooked (skinned models keep their skeleton at every level), with the editor's scene-wide LOD view (a level forced, levels coloured) and a stats overlay. In 3-D: on Windows, macOS, Linux, Android and iOS (3-D does not run on the web).",
+  "description": "Levels of detail for just_game_engine's 3D models, built on meshoptimizer when models are cooked (skinned models keep their skeleton at every level), with the editor's scene-wide LOD view (a level forced, levels coloured) and a stats overlay. In 3-D: on Windows, macOS, Linux, Android and iOS (not in a web game: the model tools are native code).",
   "editor": {
     "editorOnlyLibraries": [
       "editor.dart",
